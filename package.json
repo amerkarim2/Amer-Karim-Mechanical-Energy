@@ -1,0 +1,8 @@
+{
+"name": "amer-karim-mechanical-energy",
+"private": true,
+"scripts": {
+"test": "node --test"
+},
+"license": "MIT"
+}
